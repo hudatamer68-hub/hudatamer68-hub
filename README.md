@@ -1,4 +1,7 @@
-## Hi there 👋
+👋 Hey, I'm Huda  
+🎓 CS student — Cybersecurity major  
+💻 Learning Web Development on the side  
+✨ Passionate about security, coding & building useful projects
 
 <!--
 **hudatamer68-hub/hudatamer68-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
