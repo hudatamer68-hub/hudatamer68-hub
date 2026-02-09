@@ -1,7 +1,16 @@
-👋 Hey, I'm Huda  
-🎓 CS student — Cybersecurity major  
-💻 Learning Web Development on the side  
-✨ Passionate about security, coding & building useful projects
+👋 Hey, I'm Huda
+
+🎓 Cybersecurity student  
+🔐 Interested in network security & penetration testing (beginner)  
+💻 Learning web development to strengthen security fundamentals   
+
+📌 Currently focusing on:
+- Networking & security fundamentals
+- Ethical hacking basics
+- Hands-on labs & small projects
+
+Open to learning, internships, and tech events
+
 
 <!--
 **hudatamer68-hub/hudatamer68-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
